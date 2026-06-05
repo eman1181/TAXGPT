@@ -1,7 +1,26 @@
-﻿.venv/
+﻿# Virtual environment
+venv/
+
+# Python cache files
 __pycache__/
 *.pyc
 *.pyo
 *.pyd
+
+# Environment variables / secrets
 .env
-.env.*
+
+# Cache folders
+.cache/
+.huggingface/
+.cache/huggingface/
+
+# VS Code settings
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large model/cache folders if created
+models/
