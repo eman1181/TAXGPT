@@ -1,3 +1,4 @@
 ﻿model_key,model_name,num_questions,hit_at_1,hit_at_3,hit_at_5,mrr,elapsed_seconds
-baseline_all_mpnet,sentence-transformers/all-mpnet-base-v2,100,0.29,0.34,0.36,0.3183333333333333,40.71
-experiment_multilingual_e5_with_fatwa_fix,intfloat/multilingual-e5-base,100,0.63,0.78,0.85,0.7121666666666667,41.01
+baseline_all_mpnet,sentence-transformers/all-mpnet-base-v2,100,0.29,0.34,0.36,0.3183333333333333,33.03
+experiment_multilingual_e5_with_fatwa_fix,intfloat/multilingual-e5-base,100,0.63,0.78,0.85,0.7121666666666667,35.78
+experiment_bge_m3_with_fatwa_fix,BAAI/bge-m3,100,0.81,0.88,0.91,0.8448333333333333,151.14

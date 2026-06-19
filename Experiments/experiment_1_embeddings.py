@@ -12,6 +12,7 @@ Baseline:
 
 Improved Retrieval:
 - intfloat/multilingual-e5-base
+- BAAI/bge-m3
 
 Evaluation metrics:
 - Hit@1
@@ -74,6 +75,13 @@ EMBEDDING_MODELS = {
         "model_name": "intfloat/multilingual-e5-base",
         "query_prefix": "query: ",
         "passage_prefix": "passage: ",
+        "normalize": True,
+        "index_type": "ip",
+    },
+    "experiment_bge_m3_with_fatwa_fix": {
+        "model_name": "BAAI/bge-m3",
+        "query_prefix": "",
+        "passage_prefix": "",
         "normalize": True,
         "index_type": "ip",
     },
@@ -538,7 +546,7 @@ def analyze_by_source(results_df: pd.DataFrame) -> pd.DataFrame:
 
 def main():
     print("\nStarting Experiment 1: Retrieval Pipeline Improvement")
-    print("This experiment compares baseline embeddings with multilingual E5")
+    print("This experiment compares baseline embeddings with multilingual E5 and BGE-M3")
     print("and uses improved combined question-answer fatwa chunks.")
 
     chunks = build_chunks()
